@@ -1,3 +1,3 @@
 # Database Schema
 
-<img width="925" alt="Screen Shot 2023-01-24 at 10 18 28 AM" src="https://user-images.githubusercontent.com/109828290/214375353-524e6f1c-2dc2-4bce-a8da-e16e2fd90aa1.png">
+![BeFriends app](https://user-images.githubusercontent.com/109828290/214410102-0b8adf5a-6320-4a59-8df3-8553d82da1f8.png)
