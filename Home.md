@@ -4,3 +4,5 @@ This is a website clone of Facebook using Python, Javascript, and React to emula
 
 [User Stories](https://github.com/mikaelkuniko/BeFriends_facebook_fullstack_clone/wiki/User-Stories)
 
+[Features List](https://github.com/mikaelkuniko/BeFriends_facebook_fullstack_clone/wiki/Features-List)
+
