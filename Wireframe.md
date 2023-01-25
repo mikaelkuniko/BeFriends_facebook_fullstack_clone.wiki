@@ -19,17 +19,19 @@
 
 ## Home feed
 
-![Screen Shot 2023-01-24 at 10 25 07 AM](https://user-images.githubusercontent.com/109828290/214389709-0bdcbe02-a73f-43a8-b3d7-ba6d6827539e.jpg)
+![Screen Shot 2023-01-24 at 10 25 07 AM](https://user-images.githubusercontent.com/109828290/214458310-cc4b9bcc-d0ae-48f7-aaf4-6673c0a8cf1d.jpg)
+
 
 ## Create Post Modal
 
-![Screen Shot 2023-01-24 at 10 25 19 AM](https://user-images.githubusercontent.com/109828290/214389757-798e83f2-5944-4cc8-a4b1-8b17b81b0587.jpg)
+![Screen Shot 2023-01-24 at 10 25 19 AM](https://user-images.githubusercontent.com/109828290/214458301-d2a34212-c5ea-47d1-b52f-fcf6e1542c59.jpg)
 
 ## Posts / Comments
 
 ![Screen Shot 2023-01-24 at 10 27 53 AM](https://user-images.githubusercontent.com/109828290/214389828-dc2d630a-de2c-40ce-b129-befb72ecf864.jpg)
 
-![Screen Shot 2023-01-24 at 10 28 03 AM](https://user-images.githubusercontent.com/109828290/214389825-b09d5cd7-cb90-4b39-9bca-9ce39a017b0e.jpg)
+![Screen Shot 2023-01-24 at 10 28 03 AM](https://user-images.githubusercontent.com/109828290/214458282-7094c3f4-83fa-4db5-8ef9-07c5e4fc8317.jpg)
+
 
 
 
